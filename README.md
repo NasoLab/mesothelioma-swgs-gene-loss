@@ -2,7 +2,7 @@
 
 Research software for *Detection of Clinically Relevant Gene-Level Copy Number Loss in Mesothelioma by Shallow Whole-Genome Sequencing*. The four primary targets are **MTAP, CDKN2A, NF2 and TP53**. **BAP1 and SETD2** are exploratory. The same frozen policy, `combined_six_gene_research_v2.0.0-experimental`, applies to all six.
 
-**Research use only.** LOSS means the selected relative coverage evidence meets the study rule. NO_LOSS means the rule did not detect loss. It cannot establish intact alleles or exclude a focal event. NA means a decision was unavailable. These calls do not determine absolute copy number, zygosity, protein expression or treatment. No patient data or study calibration bank accompany this source.
+**Research workflow. Clinical performance has not been independently validated.** LOSS means the selected relative coverage evidence meets the study rule. NO_LOSS means the rule did not detect loss. It cannot establish intact alleles or exclude a focal event. NA means a decision was unavailable. These calls do not determine absolute copy number, zygosity, protein expression or treatment. No patient data or study calibration bank accompany this source.
 
 ## Start with a small example
 
@@ -69,7 +69,11 @@ Expect 18 gene rows, seven LOSS contexts and 168 sensitivity rows. The BAM comma
 | `genomic_context.csv`, `context_sensitivity.csv` | Selected-route extents, boundary confidence and 24 settings per LOSS |
 | `structural.csv` | Separate annotation command, one row per assessed transcript |
 
-## Scope and citation
+## License
+
+The project software is licensed under the [GNU General Public License version 3 only](LICENSE) (`GPL-3.0-only`) and comes without warranty. See [attribution and upstream notices](docs/RIGHTS.md) for inherited MIT terms, contributor credits and the separate terms for third-party software and reference resources.
+
+## Scope and limitations
 
 Low tumour content, limited depth, short genes, alignment bias, donor composition and shared losses can affect sensitivity. Thresholds were selected in development data. The internal replay checks implementation agreement and provides no independent estimate of clinical performance. The package omits patient sequences, historical donor assignments, curated pathology, extended cancer-gene analyses and the original tumour fitting runtime.
 
