@@ -1,0 +1,4 @@
+sample_id,cohort,bam,bai,sw20_target,sw20_donor
+example_tumour_1,tumour,bams/example_1.bam,bams/example_1.bam.bai,true,true
+example_tumour_2,tumour,bams/example_2.bam,bams/example_2.bam.bai,true,true
+example_pre_only,tumour,bams/example_3.bam,bams/example_3.bam.bai,false,false

@@ -1,0 +1,4 @@
+sample_id,gene,route,profile,envelope,observed,support,bounded
+synthetic_a,CDKN2A,SW20_primary,SW20,21960000-22000000,21940000-22020000,21960000-21980000,true
+synthetic_b,BAP1,PRE_fallback,PRE,,,,false
+synthetic_c,MTAP,attenuation_rescue,HF,21780000-21960000,21780000-21960000,21780000-21820000;21840000-21960000,false

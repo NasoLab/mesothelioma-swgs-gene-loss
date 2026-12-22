@@ -1,0 +1,7 @@
+gene,chrom,start_1based,end_1based,length_bp,reference_genome,coordinate_system
+BAP1,chr3,52401009,52410008,9000,hg38/GRCh38,1-based_inclusive
+CDKN2A,chr9,21967752,21994490,26739,hg38/GRCh38,1-based_inclusive
+MTAP,chr9,21793028,21941257,148230,hg38/GRCh38,1-based_inclusive
+NF2,chr22,29603557,29698600,95044,hg38/GRCh38,1-based_inclusive
+SETD2,chr3,47016437,47164840,148404,hg38/GRCh38,1-based_inclusive
+TP53,chr17,7668422,7687490,19069,hg38/GRCh38,1-based_inclusive

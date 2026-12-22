@@ -1,0 +1,4 @@
+sample_id,gene,assay,assay_binary_label
+synthetic_target,MTAP,IHC,1
+synthetic_donor,MTAP,IHC,0
+synthetic_pre_only,MTAP,IHC,NA

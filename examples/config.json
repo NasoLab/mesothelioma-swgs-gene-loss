@@ -1,0 +1,6 @@
+{
+  "cytobands": "../reference-data/prepared/cytobands.tsv",
+  "excluded_intervals": "../reference-data/prepared/excluded_intervals.tsv",
+  "pre_windows": "../reference-data/prepared/pre_windows.tsv",
+  "normal_bank": "normal_bank.csv"
+}
