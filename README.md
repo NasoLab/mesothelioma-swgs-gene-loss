@@ -74,5 +74,3 @@ Expect 18 gene rows, seven LOSS contexts and 168 sensitivity rows. The BAM comma
 Low tumour content, limited depth, short genes, alignment bias, donor composition and shared losses can affect sensitivity. Thresholds were selected in development data. The internal replay checks implementation agreement and provides no independent estimate of clinical performance. The package omits patient sequences, historical donor assignments, curated pathology, extended cancer-gene analyses and the original tumour fitting runtime.
 
 See [provenance](docs/METHODS.md), [verification and reproducibility](docs/REPRODUCIBILITY.md) and [privacy and rights](docs/RIGHTS.md).
-
-Suggested citation pending publication — [Authors]. Detection of Clinically Relevant Gene-Level Copy Number Loss in Mesothelioma by Shallow Whole-Genome Sequencing. *American Journal of Surgical Pathology*. [Year, volume, pages and DOI pending]. Software [approved tag and archive DOI pending].
